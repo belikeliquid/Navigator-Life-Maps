@@ -273,6 +273,13 @@ class NMM_Settings {
             <h2>📝 Changelog</h2>
             <div class="nmm-accordion">
                 <div class="nmm-accordion-item">
+                    <div class="nmm-accordion-header" onclick="this.nextElementSibling.classList.toggle('open')">v1.18.3 — New sign in page <span>▾</span></div>
+                    <div class="nmm-accordion-body">
+                        The Life Maps sign in page (/maps/ when signed out) is redesigned in the site's style, from mockup life-maps-landing-v1 (screen A): a solid navy hero with a LIFE MAPS headline, the promise (typo fixed), three short points, the tagline and a picture of a Bubble map; then Welcome back and Create your account cards with navy headings, white fields with a tan border and teal focus, and navy pill buttons. The old blue grey band and the small crosshair bar are gone.<br>
+                        The Cloudflare check now runs invisibly and shows a box only when it needs a click; the form waits a few seconds for it after you press the button. The invitation code is folded behind "Have an invitation code?" and opens by itself, with a note, if you try to sign up without one. Enter submits either form. On phones the points and the picture are left out so the forms come up sooner.
+                    </div>
+                </div>
+                <div class="nmm-accordion-item">
                     <div class="nmm-accordion-header" onclick="this.nextElementSibling.classList.toggle('open')">v1.18.2 — Back link to the side, dialogs above the footer <span>▾</span></div>
                     <div class="nmm-accordion-body">
                         The "Back to" circle on a linked map is now a small "← Back to (map)" link off to the upper left of the map, with no line, so it reads as a link and not a card. Arriving through a card link shows only the map you came from; opened from the maps list, it lists every map that links here.<br>

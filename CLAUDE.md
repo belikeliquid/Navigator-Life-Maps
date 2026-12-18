@@ -73,7 +73,7 @@ Node: `{id, x, y, title, subs[], parent, collapsed, date, end, task, tag, sefiro
 - AI model ids are hard-coded in `class-rest-api.php` (`/ai/questions`, `/ai/organize`, Reorganize). Read replies with `reply_json()`, which takes the first text block (newer models can put a thinking block first).
 - Titles are user text: always build HTML with `NMMCore.esc()`.
 - REST nonces: a REST call without a nonce counts as logged out, so never fetch a nonce from a REST route. `NMMCore.refreshNonce()` uses `admin-ajax.php?action=rest-nonce`; `api()` retries once on `rest_cookie_invalid_nonce`. The landing page sends no nonce.
-- Turnstile: the Simple Cloudflare Turnstile plugin (email popup) loads the script with `render=explicit` on the same pages, so `.cf-turnstile` never auto-renders. `landing.js` renders its own widget and reads `getResponse(widgetId)`.
+- Turnstile: the Simple Cloudflare Turnstile plugin (email popup) loads the script with `render=explicit` on the same pages, so `.cf-turnstile` never auto-renders. `landing.js` renders its own widget (`appearance: 'interaction-only'`, invisible unless Cloudflare needs a click) and reads `getResponse(widgetId)`, waiting up to 6 s for it (`waitTurnstile`). The sign in page's styles are the LANDING v2 block (`.nmm-landing-v2`, `.nmm-lh-*`); the older `.nmm-landing-*` rules above it are unused.
 
 ## Testing
 

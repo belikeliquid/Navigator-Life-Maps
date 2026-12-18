@@ -2583,3 +2583,76 @@ body:has(.nmm-app) .page-title:not(#footer-page *, #socket *) {
 .nmm-bubble .nmm-node:hover .nmm-node-actions, .nmm-bubble .nmm-node.nmm-selected .nmm-node-actions {
   visibility: visible; opacity: 1; transition: opacity 0.1s 0s, visibility 0s 0s;
 }
+
+/* ============================================================
+   LANDING v2 — Life Maps sign in (/maps/ signed out; templates/landing.php)
+   Navy hero with the promise and a map picture, then Log in and Create account cards.
+   The theme styles h1/h2, inputs and buttons with strong selectors, hence the !important marks.
+   ============================================================ */
+.nmm-landing-v2 { font-family: var(--nmm-font); color: var(--nmm-dark); }
+.nmm-landing-v2 .nmm-lh-hero { background: var(--nmm-navy); color: #ffffff; position: relative; overflow: hidden; width: 100%; }
+.nmm-landing-v2 .nmm-lh-hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 80% 40%, rgba(11,191,191,0.10), transparent 60%); pointer-events: none; }
+.nmm-landing-v2 .nmm-lh-hero-in { position: relative; max-width: 1180px; margin: 0 auto; padding: 56px 28px 60px; display: grid; grid-template-columns: 1.05fr 1fr; gap: 48px; align-items: center; box-sizing: border-box; }
+.nmm-landing-v2 .nmm-lh-eyebrow { display: flex; align-items: center; gap: 10px; margin: 0 0 14px !important; padding: 0; font: 600 12px var(--nmm-font) !important; letter-spacing: 0.2em; text-transform: uppercase; color: var(--nmm-teal) !important; }
+.nmm-landing-v2 .nmm-lh-eyebrow svg { width: 22px; height: 22px; flex: none; }
+.nmm-landing-v2 .nmm-lh-title { margin: 0 !important; padding: 0 !important; font: 700 56px/1 var(--nmm-font) !important; letter-spacing: 0.04em !important; text-transform: uppercase !important; color: #ffffff !important; }
+.nmm-landing-v2 .nmm-lh-lead { margin: 20px 0 0 !important; max-width: 520px; font: 400 19px/1.6 var(--nmm-font) !important; color: rgba(255,255,255,0.88) !important; }
+.nmm-landing-v2 .nmm-lh-points { list-style: none !important; margin: 26px 0 0 !important; padding: 0 !important; display: grid; gap: 10px; }
+.nmm-landing-v2 .nmm-lh-points li { display: flex; gap: 10px; align-items: flex-start; margin: 0 !important; padding: 0 !important; list-style: none !important; font: 400 15px/1.55 var(--nmm-font) !important; color: rgba(255,255,255,0.85) !important; }
+.nmm-landing-v2 .nmm-lh-points li::before { content: ''; flex: 0 0 8px; height: 8px; margin-top: 8px; border-radius: 50%; background: #C9A45C; }
+.nmm-landing-v2 .nmm-lh-motif { margin: 22px 0 0 !important; font: italic 400 23px/1.4 'Cormorant Garamond', Georgia, serif !important; color: #ffffff !important; }
+.nmm-landing-v2 .nmm-lh-preview { margin: 0; background: #F2F1EC; border-radius: 18px; overflow: hidden; box-shadow: 0 24px 60px rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.08); }
+.nmm-landing-v2 .nmm-lh-chrome { display: flex; gap: 6px; align-items: center; padding: 9px 12px; background: var(--nmm-navy2); }
+.nmm-landing-v2 .nmm-lh-chrome i { width: 9px; height: 9px; border-radius: 50%; background: rgba(255,255,255,0.25); }
+.nmm-landing-v2 .nmm-lh-chrome span { margin-left: 10px; font: 500 11px var(--nmm-font); letter-spacing: 0.06em; color: rgba(255,255,255,0.7); }
+.nmm-landing-v2 .nmm-lh-map { display: block; width: 100%; height: auto; }
+
+.nmm-landing-v2 .nmm-invite-banner { max-width: 892px; margin: 28px auto 0; box-sizing: border-box; }
+.nmm-landing-v2 .nmm-lh-auth { width: 100%; max-width: 940px; margin: 0 auto; padding: 48px 24px 72px; box-sizing: border-box; display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: start; }
+.nmm-landing-v2 .nmm-lh-card { margin: 0; padding: 32px 32px 28px; background: #ffffff; border-radius: 16px; border-top: 4px solid var(--nmm-teal); box-shadow: 0 6px 28px rgba(1,28,47,0.08); }
+.nmm-landing-v2 .nmm-lh-card-gold { border-top-color: #C9A45C; }
+.nmm-landing-v2 .nmm-lh-card-title { margin: 0 !important; padding: 0 !important; font: 700 22px/1.2 var(--nmm-font) !important; letter-spacing: 0.06em !important; text-transform: uppercase !important; color: var(--nmm-navy) !important; }
+.nmm-landing-v2 .nmm-lh-card-sub { margin: 6px 0 22px !important; font: 400 15px/1.5 var(--nmm-font) !important; color: #5f6670 !important; }
+.nmm-landing-v2 .nmm-lh-field { margin: 0 0 16px; }
+.nmm-landing-v2 .nmm-lh-field label { display: block; margin: 0 0 6px !important; font: 600 13px var(--nmm-font) !important; letter-spacing: 0 !important; text-transform: none !important; color: var(--nmm-navy) !important; }
+.nmm-landing-v2 .nmm-lh-input {
+  display: block; width: 100% !important; height: 46px !important; margin: 0 !important; padding: 0 14px !important; box-sizing: border-box;
+  border: 1.5px solid var(--nmm-border) !important; border-radius: 10px !important; background: #ffffff !important; box-shadow: none !important;
+  font: 400 16px var(--nmm-font) !important; color: var(--nmm-dark) !important;
+}
+.nmm-landing-v2 .nmm-lh-input::placeholder { color: #9aa1a8; }
+.nmm-landing-v2 .nmm-lh-input:focus { outline: none; border-color: var(--nmm-teal) !important; box-shadow: 0 0 0 3px rgba(11,191,191,0.15) !important; }
+.nmm-landing-v2 .nmm-lh-btn {
+  display: block; width: 100%; height: 48px; margin: 6px 0 0 !important; padding: 0 !important; border: 0 !important; border-radius: 999px !important;
+  background: var(--nmm-navy) !important; color: #ffffff !important; cursor: pointer;
+  font: 700 13px var(--nmm-font) !important; letter-spacing: 0.14em !important; text-transform: uppercase !important;
+}
+.nmm-landing-v2 .nmm-lh-btn:hover { background: var(--nmm-navy2) !important; }
+.nmm-landing-v2 .nmm-lh-btn:disabled { opacity: 0.6; cursor: wait; }
+.nmm-landing-v2 .nmm-lh-small { margin: 14px 0 0 !important; text-align: center; font: 400 14px var(--nmm-font) !important; }
+.nmm-landing-v2 .nmm-lh-small a { color: #2f6f8f !important; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.nmm-landing-v2 .nmm-lh-code-toggle {
+  display: inline-flex; align-items: center; gap: 6px; margin: 2px 0 14px !important; padding: 0 !important; border: 0 !important; background: none !important;
+  font: 600 14px var(--nmm-font) !important; color: #2f6f8f !important; cursor: pointer; box-shadow: none !important; text-transform: none !important; letter-spacing: 0 !important;
+}
+.nmm-landing-v2 .nmm-lh-code-toggle::before { content: '+'; display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; border-radius: 50%; border: 1.5px solid #2f6f8f; font-size: 13px; line-height: 1; }
+.nmm-landing-v2 .nmm-lh-code-toggle[aria-expanded="true"]::before { content: '−'; }
+.nmm-landing-v2 .nmm-lh-secure { display: flex; align-items: center; justify-content: center; gap: 6px; margin: 12px 0 0 !important; font: 400 12.5px var(--nmm-font) !important; color: #5f6670 !important; }
+.nmm-landing-v2 .nmm-lh-secure svg { width: 14px; height: 14px; flex: none; }
+/* Cloudflare runs invisibly; its box appears here only when it needs the person to click */
+.nmm-landing-v2 .nmm-turnstile { margin: 0; line-height: 0; }
+.nmm-landing-v2 .nmm-turnstile iframe { margin: 4px 0 12px; }
+.nmm-landing-v2 .nmm-login-error { margin: 0 0 14px; }
+
+@media (max-width: 860px) {
+  .nmm-landing-v2 .nmm-lh-hero-in { grid-template-columns: 1fr; padding: 36px 20px 40px; gap: 30px; }
+  .nmm-landing-v2 .nmm-lh-title { font-size: 40px !important; }
+  .nmm-landing-v2 .nmm-lh-lead { font-size: 17px !important; }
+  .nmm-landing-v2 .nmm-lh-auth { grid-template-columns: 1fr; padding: 28px 16px 56px; gap: 20px; }
+  .nmm-landing-v2 .nmm-lh-card { padding: 26px 22px; }
+}
+/* Phones: keep the title, promise and tagline; leave out the points and the picture so the forms come up sooner */
+@media (max-width: 600px) {
+  .nmm-landing-v2 .nmm-lh-points, .nmm-landing-v2 .nmm-lh-preview { display: none; }
+  .nmm-landing-v2 .nmm-lh-hero-in { gap: 0; padding-bottom: 32px; }
+}
