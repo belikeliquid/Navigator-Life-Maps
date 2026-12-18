@@ -6,23 +6,23 @@
    which use the same Enfold classes and need their own padding. */
 body:has(.nmm-app) #main,
 body:has(.nmm-app) #content,
-body:has(.nmm-app) .entry-content:not(#footer-page *, #socket *),
-body:has(.nmm-app) .post-content:not(#footer-page *, #socket *),
+body:has(.nmm-app) .entry-content:not(#footer-page *, #socket *, #header *),
+body:has(.nmm-app) .post-content:not(#footer-page *, #socket *, #header *),
 body:has(.nmm-app) #av-content-area,
-body:has(.nmm-app) .container:not(#footer-page *, #socket *),
-body:has(.nmm-app) .template-page:not(#footer-page *, #socket *),
-body:has(.nmm-app) .av-content-part:not(#footer-page *, #socket *),
-body:has(.nmm-app) .avia-section:not(#footer-page *, #socket *) {
+body:has(.nmm-app) .container:not(#footer-page *, #socket *, #header *),
+body:has(.nmm-app) .template-page:not(#footer-page *, #socket *, #header *),
+body:has(.nmm-app) .av-content-part:not(#footer-page *, #socket *, #header *),
+body:has(.nmm-app) .avia-section:not(#footer-page *, #socket *, #header *) {
     padding: 0 !important;
     margin: 0 !important;
     max-width: 100% !important;
 }
 
 /* Also target Enfold's inner padding wrappers */
-body:has(.nmm-app) .av-column-1:not(#footer-page *, #socket *),
-body:has(.nmm-app) .flex_column:not(#footer-page *, #socket *),
-body:has(.nmm-app) .avia_textblock:not(#footer-page *, #socket *),
-body:has(.nmm-app) .av_textblock_section:not(#footer-page *, #socket *) {
+body:has(.nmm-app) .av-column-1:not(#footer-page *, #socket *, #header *),
+body:has(.nmm-app) .flex_column:not(#footer-page *, #socket *, #header *),
+body:has(.nmm-app) .avia_textblock:not(#footer-page *, #socket *, #header *),
+body:has(.nmm-app) .av_textblock_section:not(#footer-page *, #socket *, #header *) {
     padding: 0 !important;
     margin: 0 !important;
 }
@@ -1822,10 +1822,10 @@ body:has(.nmm-landing) #top.avia-blank {
 }
 body:has(.nmm-landing) #wrap_all,
 body:has(.nmm-landing) #main,
-body:has(.nmm-landing) .container_wrap:not(#footer-page *, #socket *),
-body:has(.nmm-landing) .container_wrap.fullsize:not(#footer-page *, #socket *),
-body:has(.nmm-landing) .main_color:not(#footer-page *, #socket *),
-body:has(.nmm-landing) .container:not(#footer-page *, #socket *) {
+body:has(.nmm-landing) .container_wrap:not(#footer-page *, #socket *, #header *),
+body:has(.nmm-landing) .container_wrap.fullsize:not(#footer-page *, #socket *, #header *),
+body:has(.nmm-landing) .main_color:not(#footer-page *, #socket *, #header *),
+body:has(.nmm-landing) .container:not(#footer-page *, #socket *, #header *) {
   max-width: 100% !important;
   width: 100% !important;
   padding-left: 0 !important;
@@ -1833,7 +1833,7 @@ body:has(.nmm-landing) .container:not(#footer-page *, #socket *) {
   margin-left: 0 !important;
   margin-right: 0 !important;
 }
-body:has(.nmm-landing) .entry-content:not(#footer-page *, #socket *) {
+body:has(.nmm-landing) .entry-content:not(#footer-page *, #socket *, #header *) {
   padding: 0 !important;
   margin: 0 !important;
 }
@@ -2023,25 +2023,25 @@ body:has(.nmm-landing-page) #top.avia-blank {
 }
 body:has(.nmm-landing-page) #wrap_all,
 body:has(.nmm-landing-page) #main,
-body:has(.nmm-landing-page) .container_wrap:not(#footer-page *, #socket *),
-body:has(.nmm-landing-page) .container_wrap.fullsize:not(#footer-page *, #socket *),
-body:has(.nmm-landing-page) .main_color:not(#footer-page *, #socket *),
-body:has(.nmm-landing-page) .container:not(#footer-page *, #socket *) {
+body:has(.nmm-landing-page) .container_wrap:not(#footer-page *, #socket *, #header *),
+body:has(.nmm-landing-page) .container_wrap.fullsize:not(#footer-page *, #socket *, #header *),
+body:has(.nmm-landing-page) .main_color:not(#footer-page *, #socket *, #header *),
+body:has(.nmm-landing-page) .container:not(#footer-page *, #socket *, #header *) {
   max-width: 100% !important;
   width: 100% !important;
   padding: 0 !important;
   margin: 0 !important;
 }
-body:has(.nmm-landing-page) .entry-content:not(#footer-page *, #socket *) {
+body:has(.nmm-landing-page) .entry-content:not(#footer-page *, #socket *, #header *) {
   padding: 0 !important;
   margin: 0 !important;
 }
 
 /* Hide Enfold page title on NMM pages */
-body:has(.nmm-landing-page) .entry-title:not(#footer-page *, #socket *),
-body:has(.nmm-landing-page) .page-title:not(#footer-page *, #socket *),
-body:has(.nmm-app) .entry-title:not(#footer-page *, #socket *),
-body:has(.nmm-app) .page-title:not(#footer-page *, #socket *) {
+body:has(.nmm-landing-page) .entry-title:not(#footer-page *, #socket *, #header *),
+body:has(.nmm-landing-page) .page-title:not(#footer-page *, #socket *, #header *),
+body:has(.nmm-app) .entry-title:not(#footer-page *, #socket *, #header *),
+body:has(.nmm-app) .page-title:not(#footer-page *, #socket *, #header *) {
   display: none !important;
 }
 
@@ -2590,19 +2590,19 @@ body:has(.nmm-app) .page-title:not(#footer-page *, #socket *) {
    The theme styles h1/h2, inputs and buttons with strong selectors, hence the !important marks.
    ============================================================ */
 .nmm-landing-v2 { font-family: var(--nmm-font); color: var(--nmm-dark); }
-.nmm-landing-v2 .nmm-lh-hero { background: var(--nmm-navy); color: #ffffff; position: relative; overflow: hidden; width: 100%; }
-.nmm-landing-v2 .nmm-lh-hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 80% 40%, rgba(11,191,191,0.10), transparent 60%); pointer-events: none; }
-.nmm-landing-v2 .nmm-lh-hero-in { position: relative; max-width: 1180px; margin: 0 auto; padding: 56px 28px 60px; display: grid; grid-template-columns: 1.05fr 1fr; gap: 48px; align-items: center; box-sizing: border-box; }
-.nmm-landing-v2 .nmm-lh-eyebrow { display: flex; align-items: center; gap: 10px; margin: 0 0 14px !important; padding: 0; font: 600 12px var(--nmm-font) !important; letter-spacing: 0.2em; text-transform: uppercase; color: var(--nmm-teal) !important; }
-.nmm-landing-v2 .nmm-lh-eyebrow svg { width: 22px; height: 22px; flex: none; }
-.nmm-landing-v2 .nmm-lh-title { margin: 0 !important; padding: 0 !important; font: 700 56px/1 var(--nmm-font) !important; letter-spacing: 0.04em !important; text-transform: uppercase !important; color: #ffffff !important; }
-.nmm-landing-v2 .nmm-lh-lead { margin: 20px 0 0 !important; max-width: 520px; font: 400 19px/1.6 var(--nmm-font) !important; color: rgba(255,255,255,0.88) !important; }
-.nmm-landing-v2 .nmm-lh-points { list-style: none !important; margin: 26px 0 0 !important; padding: 0 !important; display: grid; gap: 10px; }
-.nmm-landing-v2 .nmm-lh-points li { display: flex; gap: 10px; align-items: flex-start; margin: 0 !important; padding: 0 !important; list-style: none !important; font: 400 15px/1.55 var(--nmm-font) !important; color: rgba(255,255,255,0.85) !important; }
-.nmm-landing-v2 .nmm-lh-points li::before { content: ''; flex: 0 0 8px; height: 8px; margin-top: 8px; border-radius: 50%; background: #C9A45C; }
-.nmm-landing-v2 .nmm-lh-motif { margin: 22px 0 0 !important; font: italic 400 23px/1.4 'Cormorant Garamond', Georgia, serif !important; color: #ffffff !important; }
-.nmm-landing-v2 .nmm-lh-preview { margin: 0; background: #F2F1EC; border-radius: 18px; overflow: hidden; box-shadow: 0 24px 60px rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.08); }
-.nmm-landing-v2 .nmm-lh-chrome { display: flex; gap: 6px; align-items: center; padding: 9px 12px; background: var(--nmm-navy2); }
+/* The page header follows the site's standard (as on /tools/): tan band, 1180px column with 50px
+   padding, 70px above and 84px below, small blue grey eyebrow, 52px navy uppercase title, 17px grey intro */
+.nmm-landing-v2 .nmm-lh-hero { background: #F4F1EA; color: var(--nmm-dark); width: 100%; border-bottom: 1px solid #E7E4DB; }
+.nmm-landing-v2 .nmm-lh-hero-in { max-width: 1180px; margin: 0 auto; padding: 70px 50px 84px; display: grid; grid-template-columns: 1.05fr 1fr; gap: 56px; align-items: center; box-sizing: border-box; }
+.nmm-landing-v2 .nmm-lh-eyebrow { margin: 0 0 8px !important; padding: 0; font: 600 12px var(--nmm-font) !important; letter-spacing: 0.16em !important; text-transform: uppercase; color: #2f6f8f !important; }
+.nmm-landing-v2 .nmm-lh-title { margin: 0 !important; padding: 0 !important; font: 700 52px/1.1 var(--nmm-font) !important; letter-spacing: normal !important; text-transform: uppercase !important; color: var(--nmm-navy) !important; }
+.nmm-landing-v2 .nmm-lh-lead { margin: 14px 0 0 !important; max-width: 640px; font: 400 17px/1.65 var(--nmm-font) !important; color: #6b7280 !important; }
+.nmm-landing-v2 .nmm-lh-points { list-style: none !important; margin: 22px 0 0 !important; padding: 0 !important; display: grid; gap: 8px; }
+.nmm-landing-v2 .nmm-lh-points li { display: flex; gap: 10px; align-items: flex-start; margin: 0 !important; padding: 0 !important; list-style: none !important; font: 400 15px/1.55 var(--nmm-font) !important; color: var(--nmm-dark) !important; }
+.nmm-landing-v2 .nmm-lh-points li::before { content: ''; flex: 0 0 7px; height: 7px; margin-top: 8px; border-radius: 50%; background: #C9A45C; }
+.nmm-landing-v2 .nmm-lh-motif { margin: 22px 0 0 !important; font: italic 400 22px/1.4 'Cormorant Garamond', Georgia, serif !important; color: var(--nmm-navy) !important; }
+.nmm-landing-v2 .nmm-lh-preview { margin: 0; background: #F2F1EC; border-radius: 16px; overflow: hidden; border: 1px solid var(--nmm-border); box-shadow: 0 14px 36px rgba(1,28,47,0.12); }
+.nmm-landing-v2 .nmm-lh-chrome { display: flex; gap: 6px; align-items: center; padding: 9px 12px; background: var(--nmm-navy); }
 .nmm-landing-v2 .nmm-lh-chrome i { width: 9px; height: 9px; border-radius: 50%; background: rgba(255,255,255,0.25); }
 .nmm-landing-v2 .nmm-lh-chrome span { margin-left: 10px; font: 500 11px var(--nmm-font); letter-spacing: 0.06em; color: rgba(255,255,255,0.7); }
 .nmm-landing-v2 .nmm-lh-map { display: block; width: 100%; height: auto; }
@@ -2645,9 +2645,8 @@ body:has(.nmm-app) .page-title:not(#footer-page *, #socket *) {
 .nmm-landing-v2 .nmm-login-error { margin: 0 0 14px; }
 
 @media (max-width: 860px) {
-  .nmm-landing-v2 .nmm-lh-hero-in { grid-template-columns: 1fr; padding: 36px 20px 40px; gap: 30px; }
+  .nmm-landing-v2 .nmm-lh-hero-in { grid-template-columns: 1fr; padding: 44px 24px 48px; gap: 32px; }
   .nmm-landing-v2 .nmm-lh-title { font-size: 40px !important; }
-  .nmm-landing-v2 .nmm-lh-lead { font-size: 17px !important; }
   .nmm-landing-v2 .nmm-lh-auth { grid-template-columns: 1fr; padding: 28px 16px 56px; gap: 20px; }
   .nmm-landing-v2 .nmm-lh-card { padding: 26px 22px; }
 }

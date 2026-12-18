@@ -1,5 +1,6 @@
 <?php if ( ! defined( 'ABSPATH' ) ) exit;
-// Life Maps sign in (/maps/ when signed out). Navy hero with the promise and a picture of a map,
+// Life Maps sign in (/maps/ when signed out). A page header in the site's standard style (tan band,
+// eyebrow, navy title, grey intro) with the promise and a picture of a map,
 // then two cards: log in, and create an account. Script: assets/js/landing.js.
 // Styles: "LANDING v2" in mindmaps.css (the older .nmm-landing-* rules no longer apply here).
 $ts_site_key = get_option( 'nmm_turnstile_site_key', '' );
@@ -9,10 +10,7 @@ $ts_site_key = get_option( 'nmm_turnstile_site_key', '' );
   <section class="nmm-lh-hero">
     <div class="nmm-lh-hero-in">
       <div class="nmm-lh-copy">
-        <p class="nmm-lh-eyebrow">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/><circle cx="4.5" cy="5" r="2.4"/><circle cx="19.5" cy="5" r="2.4"/><circle cx="12" cy="20.5" r="2.4"/><path d="M9.3 9.4 6.3 6.7M14.7 9.4l3-2.7M12 16v2"/></svg>
-          Navigator Tools · Software
-        </p>
+        <p class="nmm-lh-eyebrow">Software</p>
         <h1 class="nmm-lh-title">Life Maps</h1>
         <p class="nmm-lh-lead">Where vision meets action, ideas find structure and goals find ground. Start with a list, build a map, set your compass.</p>
         <ul class="nmm-lh-points">

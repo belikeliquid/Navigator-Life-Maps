@@ -3,13 +3,13 @@
  * Plugin Name: Navigator Life Maps
  * Plugin URI: https://navigatorproject.org
  * Description: Navigator Life Maps: visual life and project mapping for Navigator Leadership Group. Multi-map manager, Kanban view, Tree of Life template, outline import, and WordPress user auth.
- * Version: 1.18.3
+ * Version: 1.18.4
  * Author: Liquid Media / Navigator Leadership Group
  */
 
 if ( ! defined( 'ABSPATH' ) ) exit;
 
-define( 'NMM_VERSION', '1.18.3' );
+define( 'NMM_VERSION', '1.18.4' );
 define( 'NMM_PATH', plugin_dir_path( __FILE__ ) );
 define( 'NMM_URL', plugin_dir_url( __FILE__ ) );
 
@@ -106,9 +106,9 @@ class Navigator_MindMaps {
 
         $custom_css = get_option( 'nmm_custom_css', NMM_Settings::default_enfold_css() );
         if ( $custom_css ) {
-            // Layout fixes such as `body:has(.nmm-app) .container` would also strip the site footer,
-            // which uses the same Enfold classes: keep class rules out of the footer and #socket.
-            $custom_css = preg_replace( '/(body:has\(\.nmm-[\w-]+\)\s+)(\.[\w-]+(?:\.[\w-]+)*)(\s*[,{])/', '$1$2:not(#footer-page *, #socket *)$3', $custom_css );
+            // Layout fixes such as `body:has(.nmm-app) .container` would also strip the site header and footer,
+            // which use the same Enfold classes: keep class rules out of #header, the footer and #socket.
+            $custom_css = preg_replace( '/(body:has\(\.nmm-[\w-]+\)\s+)(\.[\w-]+(?:\.[\w-]+)*)(\s*[,{])/', '$1$2:not(#footer-page *, #socket *, #header *)$3', $custom_css );
             echo '<style id="nmm-custom-css">' . wp_strip_all_tags( $custom_css ) . '</style>';
         }
     }

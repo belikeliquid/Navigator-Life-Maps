@@ -273,6 +273,13 @@ class NMM_Settings {
             <h2>📝 Changelog</h2>
             <div class="nmm-accordion">
                 <div class="nmm-accordion-item">
+                    <div class="nmm-accordion-header" onclick="this.nextElementSibling.classList.toggle('open')">v1.18.4 — Site header fixed, sign in page header in the site style <span>▾</span></div>
+                    <div class="nmm-accordion-body">
+                        Fixed: on every Life Maps page the site header was stretched to the full window width (logo at the far left edge). The layout rules that let maps use the whole screen also caught the header's column; they now leave the header alone, as they already did the footer (in the plugin's styles and in the saved custom CSS as printed).<br>
+                        The sign in page header now follows the site's standard page header, as on Tools: a light tan band in the site's 1180px column, a small SOFTWARE eyebrow, the LIFE MAPS title, the promise as the grey intro, the three points and the tagline, with the map picture on the right.
+                    </div>
+                </div>
+                <div class="nmm-accordion-item">
                     <div class="nmm-accordion-header" onclick="this.nextElementSibling.classList.toggle('open')">v1.18.3 — New sign in page <span>▾</span></div>
                     <div class="nmm-accordion-body">
                         The Life Maps sign in page (/maps/ when signed out) is redesigned in the site's style, from mockup life-maps-landing-v1 (screen A): a solid navy hero with a LIFE MAPS headline, the promise (typo fixed), three short points, the tagline and a picture of a Bubble map; then Welcome back and Create your account cards with navy headings, white fields with a tan border and teal focus, and navy pill buttons. The old blue grey band and the small crosshair bar are gone.<br>
